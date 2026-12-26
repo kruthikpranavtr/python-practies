@@ -114,7 +114,8 @@ function list() {
 }
 
 function starter(ex) {
-  return `# ${Object.keys(ex.cases[0][0]).join(', ')} already set. Write your code below.\n`;
+  const names = Object.keys(ex.cases[0][0]);
+  return `# ${names.join(', ')} ${names.length > 1 ? 'are' : 'is'} already set. Write your code below.\n`;
 }
 
 function show(i) {
