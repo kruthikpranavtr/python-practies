@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Practice: if conditions</title>
+<meta name="description" content="Ten small if-condition exercises in Python. Write code in the browser and check it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e3a8a'/%3E%3Ctext x='16' y='22' font-size='16' font-family='monospace' font-weight='700' fill='%23fffdf7' text-anchor='middle'%3Eif%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Python Practice</h1>
+    <p>Ten small exercises on <code>if</code>, <code>elif</code> and <code>else</code>. You write the code, the page checks it.</p>
+  </header>
+  <nav aria-label="Exercises"><div id="list"></div><span id="progress"></span></nav>
+  <section>
+    <h2 id="title"></h2>
+    <p id="task"></p>
+    <details id="hintbox"><summary>Hint</summary><p id="hint"></p></details>
+    <label for="code">Your code</label>
+    <textarea id="code" rows="11" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>
+    <div class="actions">
+      <button type="button" id="run">Run</button>
+      <button type="button" id="check" class="main">Check</button>
+      <button type="button" id="reset" class="plain">Start again</button>
+    </div>
+    <div id="output" role="status" aria-live="polite"></div>
+  </section>
+  <footer>Python runs inside your browser. Your code stays on this device. <a href="https://github.com/kruthikpranavtr/python-practies">Source</a></footer>
+</main>
+<noscript><p>This page needs JavaScript to run Python.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
